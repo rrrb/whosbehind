@@ -1,0 +1,21 @@
+{
+  "id": "com.whosbehind.steamstream",
+  "version": "0.1.0",
+  "vendor": "whosbehind",
+  "type": "web",
+  "main": "index.html",
+  "title": "Steam Stream",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "iconColor": "#171a21",
+  "splashBackground": "splash.png",
+  "bgColor": "#171a21",
+  "requiredMemory": 200,
+  "resolution": "1920x1080",
+  "supportPortraitMode": false,
+  "disableBackHistoryAPI": true,
+  "handlesRelaunch": true,
+  "accessibility": {
+    "supportsAudioGuidance": false
+  }
+}
